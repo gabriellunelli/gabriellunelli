@@ -5,7 +5,7 @@
 <h2 align="center">Sobre mim</h2>
 
 <p align="center">
-  Estudante de Tecnologia da Informação, com foco em desenvolvimento Backend utilizando Node.js e TypeScript.
+  Estudante de Tecnologia da Informação, com foco em desenvolvimento Backend utilizando Node.js, Express.js e TypeScript.
   <br />
   Tenho interesse em desenvolvimento de aplicações, arquitetura de software e, futuramente, Segurança de Aplicações (AppSec), Pentest e Red Team.
 </p>
@@ -15,7 +15,7 @@
 <p align="center">
   Carreira Tech — Desenvolvimento Back-End (SCTEC / SENAI-SC)
   <br />
-  Linux Essentials — LINUXTips
+  Bootcamp AWS Cibersegurança - DIO
 </p>
 
 ---
@@ -29,7 +29,7 @@
         <a href="https://github.com/gabriellunelli/Emy-Nails-V2.0">Emy Nails</a>
       </h3>
       <p align="center">
-        Website desenvolvido para uma profissional de Nail Design, com solicitação de agendamentos via WhatsApp.
+        Website desenvolvido para profissional de Nail Design, com solicitação de agendamentos via WhatsApp.
       </p>
     </td>
     <td width="33%" valign="top">
