@@ -5,9 +5,9 @@
 <h2 align="center">About me</h2>
 
 <p align="center">
-  IT student, with focus on Data engineering.
+  God blesses!
   <br />
-  I like Data and Cybersecurity
+  Focus on Data and Cybersecurity
 </p>
 
 <h2 align="center">Currently studying</h2>
