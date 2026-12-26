@@ -2,25 +2,25 @@
   <img src="images/banner.png" width="100%" />
 </p>
 
-<h2 align="center">Sobre mim</h2>
+<h2 align="center">About me</h2>
 
 <p align="center">
-  Estudante de Tecnologia da Informação, com foco em desenvolvimento Backend utilizando Node.js, Express.js e TypeScript.
+  IT student, with focus on Data engineering.
   <br />
-  Tenho interesse em desenvolvimento de aplicações, arquitetura de software e, futuramente, Segurança de Aplicações (AppSec), Pentest e Red Team.
+  I like Data and Cybersecurity
 </p>
 
-<h2 align="center">Estudando atualmente</h2>
+<h2 align="center">Currently studying</h2>
 
 <p align="center">
-  Carreira Tech — Desenvolvimento Back-End (SCTEC / SENAI-SC)
+  CS50's Introduction to Programming with Python - Harvard University
   <br />
-  Bootcamp AWS Cibersegurança - DIO
+  Google Data Analytics - Coursera
 </p>
 
 ---
 
-<h2 align="center">Projetos</h2>
+<h2 align="center">Projects</h2>
 
 <table align="center">
   <tr>
@@ -57,7 +57,7 @@
 
 ---
 
-<h2 align="center">Tecnologias e ferramentas</h2>
+<h2 align="center">Technologies and tools</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,postgresql,html,css,git,github,vscode,linux" />
