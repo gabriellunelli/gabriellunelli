@@ -2,12 +2,13 @@
   <img src="images/banner.png" width="100%" />
 </p>
 
+<h1 align="center">God blesses!</h1>
+
 <h2 align="center">About me</h2>
 
 <p align="center">
-  God blesses!
-  <br />
-  Focus on Data and Cybersecurity
+  I am an IT student, always studying and looking to improve. I started with backend development and, along the way, discovered other interests, especially Data Engineering and Cybersecurity.
+  
 </p>
 
 <h2 align="center">Currently studying</h2>
@@ -29,7 +30,7 @@
         <a href="https://github.com/gabriellunelli/Emy-Nails-V2.0">Emy Nails</a>
       </h3>
       <p align="center">
-        Website desenvolvido para profissional de Nail Design, com solicitação de agendamentos via WhatsApp.
+        Website developed for Nail Design professional, with appointment requests via WhatsApp.
       </p>
     </td>
     <td width="33%" valign="top">
@@ -37,7 +38,7 @@
         <a href="https://github.com/gabriellunelli/PokedexTypeScriptLite">Pokédex TypeScript Lite</a>
       </h3>
       <p align="center">
-        Projeto em TypeScript que consome a PokéAPI e aplica conceitos de organização, tipagem e consumo de APIs.
+        TypeScript project that consumes the PokéAPI and apply concepts like organization, typing and API consume. 
       </p>
     </td>
     <td width="33%" valign="top">
@@ -45,14 +46,14 @@
         <a href="https://github.com/gabriellunelli/CS50_Python">CS50 Python</a>
       </h3>
       <p align="center">
-        Exercícios e projetos desenvolvidos durante o CS50's Introduction to Programming with Python, de Harvard.
+        Exercises and projects developed during the CS50's Introduction to Programming with Python, from Harvard.
       </p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/gabriellunelli/SCTEC">Exercícios e estudos do SCTEC</a>
+  <a href="https://github.com/gabriellunelli/SCTEC">Exercises and studies from SCTEC</a>
 </p>
 
 ---
@@ -63,7 +64,7 @@
   <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,postgresql,html,css,git,github,vscode,linux" />
 </p>
 
-<h3 align="center">Ferramentas de IA</h3>
+<h3 align="center">AI tools</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ChatGPT-000000?style=flat-square&logo=openai&logoColor=white" />
@@ -87,7 +88,7 @@
 
 ---
 
-<h2 align="center">Contato</h2>
+<h2 align="center">Contact</h2>
 
 <p align="center">
   <a href="https://linkedin.com/in/gabriellunelli">
@@ -96,7 +97,7 @@
 </p>
 
 <p align="center">
-  <i>"Tudo o que fizerem, façam de todo o coração, como para o Senhor."</i>
+  <i>"Whatever you do, do it with all your heart, as if for the Lord."</i>
   <br />
   <b>Colossenses 3:23</b>
 </p>
